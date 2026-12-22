@@ -1,0 +1,222 @@
+# English|Português|Français|Deutsch|Italiano
+# {0}, {1}... se sustituyen: no los quites. / {0}, {1}... are filled in: keep them.
+RAM: {0} GB free of {1}|RAM: {0} GB livres de {1}|RAM : {0} Go libres sur {1}|RAM: {0} GB von {1} frei|RAM: {0} GB liberi su {1}
+{0} GB free of {1}|{0} GB livres de {1}|{0} Go libres sur {1}|{0} GB von {1} frei|{0} GB liberi su {1}
+{0} on screen|{0} na tela|{0} à l'écran|{0} auf dem Bildschirm|{0} sullo schermo
+Compared with the last {0}|Em relação às últimas {0}|Par rapport aux {0} dernières|Im Vergleich zu den letzten {0}|Rispetto alle ultime {0}
+{0} of {1}|{0} de {1}|{0} sur {1}|{0} von {1}|{0} su {1}
+{0} of {1}{2}|{0} de {1}{2}|{0} sur {1}{2}|{0} von {1}{2}|{0} su {1}{2}
+{0} to {1} of {2}|{0} a {1} de {2}|{0} à {1} sur {2}|{0} bis {1} von {2}|Da {0} a {1} di {2}
+{0} stutters per minute|{0} travadas por minuto|{0} saccades par minute|{0} Ruckler pro Minute|{0} scatti al minuto
+With {0}|Com {0}|Avec {0}|Mit {0}|Con {0}
+Opens {0} in game|Abre {0} no jogo|Ouvre {0} dans le jeu|Öffnet {0} im Spiel|Apre {0} nel gioco
+Now: {0}|Agora: {0}|Actuellement : {0}|Jetzt: {0}|Ora: {0}
+{0} mods missing|Faltam {0} mods|{0} mods manquants|{0} Mods fehlen|Mancano {0} mod
+Still open: {0}. It may be asking you to save.|Ainda aberto: {0}. Talvez pergunte se quer salvar.|Encore ouvert : {0}. Il demande peut-être d'enregistrer.|Noch offen: {0}. Vielleicht fragt es, ob du speichern willst.|Ancora aperto: {0}. Forse chiede se vuoi salvare.
+Done. You freed {0} GB.|Pronto. Você liberou {0} GB.|Terminé. {0} Go libérés.|Fertig. {0} GB freigegeben.|Fatto. Hai liberato {0} GB.
+It is inside the folder {0}: move it to mods to use it|Está dentro da pasta {0}: mova para mods para usar|Il est dans le dossier {0} : déplace-le dans mods pour l'utiliser|Liegt im Ordner {0}: zum Benutzen nach mods verschieben|È nella cartella {0}: spostalo in mods per usarlo
+‹   By time of day ({0})   ›|‹   Pela hora ({0})   ›|‹   Selon l'heure ({0})   ›|‹   Nach Uhrzeit ({0})   ›|‹   In base all'ora ({0})   ›
+‹   {0}   ›|‹   {0}   ›|‹   {0}   ›|‹   {0}   ›|‹   {0}   ›
+{0} groups at most. Delete one first.|No máximo {0} grupos. Apague um antes.|{0} groupes maximum. Supprimes-en un d'abord.|Höchstens {0} Gruppen. Lösche zuerst eine.|Al massimo {0} gruppi. Eliminane prima uno.
+Only {0} GB of RAM free. The game may stutter: better close some programs first.|Só restam {0} GB de RAM livres. O jogo pode travar: melhor fechar alguns programas antes.|Il ne reste que {0} Go de RAM. Le jeu peut saccader : mieux vaut fermer des programmes avant.|Nur noch {0} GB RAM frei. Das Spiel kann ruckeln: Schließe besser vorher ein paar Programme.|Restano solo {0} GB di RAM. Il gioco può andare a scatti: meglio chiudere prima qualche programma.
+Only {0} GB left on drive {1}. It may fill up while preparing shaders and fail.|Só restam {0} GB no disco {1}. Ele pode encher ao preparar os efeitos e dar erro.|Il ne reste que {0} Go sur le disque {1}. Il peut se remplir pendant la préparation des effets et provoquer une erreur.|Nur noch {0} GB auf Laufwerk {1}. Es kann beim Vorbereiten der Effekte volllaufen und einen Fehler auslösen.|Restano solo {0} GB sul disco {1}. Può riempirsi mentre prepara gli effetti e dare errore.
+Your graphics driver has changed (now {0}). The game may have to prepare its shaders again and take longer to open.|O driver da placa de vídeo mudou (agora {0}). O jogo pode ter que preparar os efeitos de novo e demorar mais para abrir.|Le pilote graphique a changé (maintenant {0}). Le jeu devra peut-être refaire ses effets et mettre plus de temps à s'ouvrir.|Dein Grafiktreiber wurde geändert (jetzt {0}). Das Spiel muss die Effekte vielleicht neu vorbereiten und braucht dann länger zum Öffnen.|Il driver della scheda grafica è cambiato (ora {0}). Il gioco potrebbe dover preparare di nuovo gli effetti e metterci di più ad aprirsi.
+Your record: {0} real FPS, on {1}.|Seu recorde: {0} FPS reais, em {1}.|Ton record : {0} FPS réels, le {1}.|Dein Rekord: {0} echte FPS, am {1}.|Il tuo record: {0} FPS reali, il {1}.
+Your record: {0} real FPS with {1}, on {2}.|Seu recorde: {0} FPS reais com {1}, em {2}.|Ton record : {0} FPS réels avec {1}, le {2}.|Dein Rekord: {0} echte FPS mit {1}, am {2}.|Il tuo record: {0} FPS reali con {1}, il {2}.
+The game closed with code {0} and left no explanation.|O jogo fechou com o código {0} e não deixou explicação.|Le jeu s'est fermé avec le code {0} sans laisser d'explication.|Das Spiel wurde mit Code {0} beendet und hat keine Erklärung hinterlassen.|Il gioco si è chiuso con il codice {0} senza lasciare spiegazioni.
+A mod has crashed: {0}.|Um mod falhou: {0}.|Un mod a planté : {0}.|Ein Mod ist abgestürzt: {0}.|Un mod è andato in crash: {0}.
+The game crashed while the mod {0} was running.|O jogo falhou enquanto o mod {0} funcionava.|Le jeu a planté pendant que le mod {0} tournait.|Das Spiel ist abgestürzt, während der Mod {0} lief.|Il gioco è andato in crash mentre il mod {0} era in funzione.
+The {0} graphics driver has crashed ({1}).|O driver da placa de vídeo {0} falhou ({1}).|Le pilote graphique {0} a planté ({1}).|Der {0}-Grafiktreiber ist abgestürzt ({1}).|Il driver grafico {0} è andato in crash ({1}).
+The engine that runs the game on PC has crashed{0}.|O motor que faz o jogo rodar no PC falhou{0}.|Le moteur qui fait tourner le jeu sur PC a planté{0}.|Die Engine, die das Spiel auf dem PC ausführt, ist abgestürzt{0}.|Il motore che fa girare il gioco su PC è andato in crash{0}.
+About {0} minutes left|Faltam uns {0} minutos|Encore {0} minutes environ|Noch etwa {0} Minuten|Mancano circa {0} minuti
+{0}  ·  {1}{2}|{0}  ·  {1}{2}|{0}  ·  {1}{2}|{0}  ·  {1}{2}|{0}  ·  {1}{2}
+PLAY|JOGAR|JOUER|SPIELEN|GIOCA
+My games|Meus jogos|Mes jeux|Meine Spiele|I miei giochi
+Free up RAM|Liberar RAM|Libérer la RAM|RAM freigeben|Libera RAM
+Controls|Controles|Commandes|Steuerung|Comandi
+Settings|Configurações|Paramètres|Einstellungen|Impostazioni
+Sessions and trophies|Partidas e troféus|Parties et trophées|Sitzungen und Trophäen|Partite e trofei
+Quit|Sair|Quitter|Beenden|Esci
+Choose your game|Escolha seu jogo|Choisis ton jeu|Wähle dein Spiel|Scegli il tuo gioco
+Move|Mover|Se déplacer|Bewegen|Muovi
+Move and change|Mover e alterar|Se déplacer et changer|Bewegen und ändern|Muovi e cambia
+Back|Voltar|Retour|Zurück|Indietro
+Play|Jogar|Jouer|Spielen|Gioca
+Choose|Escolher|Choisir|Wählen|Scegli
+Open|Abrir|Ouvrir|Öffnen|Apri
+Change|Alterar|Changer|Ändern|Cambia
+Use this|Usar este|Utiliser celui-ci|Diesen benutzen|Usa questo
+Use|Usar|Utiliser|Benutzen|Usa
+Save|Salvar|Enregistrer|Speichern|Salva
+Select|Marcar|Cocher|Markieren|Seleziona
+Close|Fechar|Fermer|Schließen|Chiudi
+Turn off|Desligar|Désactiver|Ausschalten|Disattiva
+Mute|Silenciar|Couper le son|Stumm|Silenzia
+Unmute|Ativar som|Activer le son|Ton an|Attiva audio
+Trophies|Troféus|Trophées|Trophäen|Trofei
+Back to menu|Voltar ao menu|Retour au menu|Zurück zum Menü|Torna al menu
+Enter|Enter|Entrée|Enter|Invio
+Remove from list|Tirar da lista|Retirer de la liste|Aus der Liste entfernen|Togli dalla lista
+Delete group|Apagar grupo|Supprimer le groupe|Gruppe löschen|Elimina gruppo
+Other folder|Outra pasta|Autre dossier|Anderer Ordner|Altra cartella
+Close the launcher and keep waiting|Fechar o launcher e continuar esperando|Fermer le launcher et continuer d'attendre|Launcher schließen und weiter warten|Chiudi il launcher e continua ad aspettare
+✓ In use|✓ Em uso|✓ Utilisé|✓ Aktiv|✓ In uso
+Choose the file that opens the game|Escolher o arquivo que abre o jogo|Choisir le fichier qui ouvre le jeu|Datei wählen, die das Spiel öffnet|Scegli il file che apre il gioco
+Add another|Adicionar outro|En ajouter un autre|Weiteres hinzufügen|Aggiungi un altro
+Choose the file you open the game with|Escolha o arquivo com que você abre o jogo|Choisis le fichier avec lequel tu ouvres le jeu|Wähle die Datei, mit der du das Spiel öffnest|Scegli il file con cui apri il gioco
+Game or start file|Jogo ou arquivo de início|Jeu ou fichier de démarrage|Spiel oder Startdatei|Gioco o file di avvio
+Choose the folder your game loads mods from|Escolha a pasta de onde o jogo carrega os mods|Choisis le dossier où ton jeu charge les mods|Wähle den Ordner, aus dem dein Spiel Mods lädt|Scegli la cartella da cui il gioco carica i mod
+Last session|Última partida|Dernière partie|Letzte Sitzung|Ultima partita
+real FPS|FPS reais|FPS réels|echte FPS|FPS reali
+played|jogados|de jeu|gespielt|giocati
+This game does not report its FPS|Este jogo não informa seus FPS|Ce jeu n'indique pas ses FPS|Dieses Spiel meldet keine FPS|Questo gioco non indica i suoi FPS
+Stutters (over 0.1 s)|Travadas (mais de 0,1 s)|Saccades (plus de 0,1 s)|Ruckler (über 0,1 s)|Scatti (oltre 0,1 s)
+Peak VRAM|VRAM máxima|VRAM max.|VRAM-Spitze|VRAM massima
+no data|sem dados|aucune donnée|keine Daten|nessun dato
+Errors|Erros|Erreurs|Fehler|Errori
+With this one|Com esta versão|Avec celui-ci|Mit diesem|Con questa versione
+first session|primeira partida|première partie|erste Sitzung|prima partita
+Compared with the last one|Em relação à anterior|Par rapport à la précédente|Im Vergleich zur letzten|Rispetto alla precedente
+Test session|Partida de teste|Partie de test|Testsitzung|Partita di prova
+not compared|não se compara|non comparée|nicht verglichen|non confrontata
+today|hoje|aujourd'hui|heute|oggi
+yesterday|ontem|hier|gestern|ieri
+My sessions|Minhas partidas|Mes parties|Meine Sitzungen|Le mie partite
+See trophies|Ver troféus|Voir les trophées|Trophäen ansehen|Vedi trofei
+No sessions yet|Nenhuma partida ainda|Aucune partie pour l'instant|Noch keine Sitzungen|Ancora nessuna partita
+The fastest|A mais rápida|Le plus rapide|Am schnellsten|La più veloce
+Real FPS, not counting generated ones. Average of your last 10 sessions with each.|FPS reais, sem contar os gerados. Média das suas últimas 10 partidas com cada um.|FPS réels, sans compter les images générées. Moyenne de tes 10 dernières parties avec chacun.|Echte FPS ohne generierte Bilder. Durchschnitt deiner letzten 10 Sitzungen mit jedem.|FPS reali, senza contare quelli generati. Media delle ultime 10 partite con ognuno.
+It depends on the area: to compare fairly, play in the same place.|Depende da área: para comparar bem, jogue no mesmo lugar.|Cela dépend de la zone : pour bien comparer, joue au même endroit.|Es hängt vom Gebiet ab: Spiele zum Vergleichen am selben Ort.|Dipende dalla zona: per confrontare bene, gioca nello stesso posto.
+Your record appears if your game reports its FPS.|O recorde aparece se o seu jogo informar os FPS.|Ton record apparaît si ton jeu indique ses FPS.|Dein Rekord erscheint, wenn dein Spiel seine FPS meldet.|Il record appare se il gioco indica i suoi FPS.
+Trophy earned|Troféu conquistado|Trophée obtenu|Trophäe erhalten|Trofeo ottenuto
+Welcome to the city|Bem-vindo à cidade|Bienvenue en ville|Willkommen in der Stadt|Benvenuto in città
+Neon|Néon|Néon|Neon|Neon
+Play your first session|Jogue sua primeira partida|Joue ta première partie|Spiele deine erste Sitzung|Gioca la tua prima partita
+Regular customer|Cliente habitual|Client régulier|Stammkunde|Cliente abituale
+Play 10 sessions|Jogue 10 partidas|Joue 10 parties|Spiele 10 Sitzungen|Gioca 10 partite
+Local resident|Morador do bairro|Habitant du quartier|Anwohner|Uno del quartiere
+Play 50 sessions|Jogue 50 partidas|Joue 50 parties|Spiele 50 Sitzungen|Gioca 50 partite
+An hour at the wheel|Uma hora ao volante|Une heure au volant|Eine Stunde am Steuer|Un'ora al volante
+Play for 1 hour in total|Some 1 hora de jogo|Joue 1 heure au total|Spiele insgesamt 1 Stunde|Gioca per 1 ora in totale
+King of the road|Rei da estrada|Roi de la route|König der Straße|Re della strada
+Play for 10 hours in total|Some 10 horas de jogo|Joue 10 heures au total|Spiele insgesamt 10 Stunden|Gioca per 10 ore in totale
+In one go|De uma vez só|D'une traite|In einem Rutsch|Tutto d'un fiato
+Play 30 minutes in one session|Jogue 30 minutos em uma partida|Joue 30 minutes en une partie|Spiele 30 Minuten am Stück|Gioca 30 minuti in una partita
+Marathon|Maratona|Marathon|Marathon|Maratona
+Play 2 hours in one session|Jogue 2 horas em uma partida|Joue 2 heures en une partie|Spiele 2 Stunden am Stück|Gioca 2 ore in una partita
+Smooth as silk|Liso como seda|Doux comme la soie|Glatt wie Seide|Liscio come la seta
+10 minutes without a stutter|10 minutos sem nenhuma travada|10 minutes sans saccade|10 Minuten ohne Ruckler|10 minuti senza scatti
+Not a scratch|Nem um arranhão|Pas une égratignure|Ohne einen Kratzer|Senza un graffio
+10 sessions in a row, no errors|10 partidas seguidas sem erros|10 parties de suite sans erreur|10 Sitzungen in Folge ohne Fehler|10 partite di fila senza errori
+Full throttle|A todo vapor|Plein gaz|Vollgas|A tutto gas
+Average 50 real FPS over 5 minutes|Média de 50 FPS reais em 5 minutos|50 FPS réels en moyenne sur 5 min|Im Schnitt 50 echte FPS in 5 Min.|Media di 50 FPS reali in 5 minuti
+Taster|Degustador|Goûteur|Feinschmecker|Assaggiatore
+Play with 3 different versions|Jogue com 3 versões diferentes|Joue avec 3 versions différentes|Spiele mit 3 Versionen|Gioca con 3 versioni diverse
+Night owl|Coruja|Oiseau de nuit|Nachteule|Nottambulo
+End a session between 0:00 and 6:00|Termine uma partida entre 0h e 6h|Finis une partie entre 0 h et 6 h|Beende eine Sitzung von 0 bis 6 Uhr|Finisci una partita tra le 0 e le 6
+Before you play|Antes de jogar|Avant de jouer|Vor dem Spielen|Prima di giocare
+Play anyway|Jogar mesmo assim|Jouer quand même|Trotzdem spielen|Gioca comunque
+Closing…|Fechando…|Fermeture…|Wird geschlossen…|Chiusura…
+Close selected|Fechar os marcados|Fermer les programmes cochés|Markierte schließen|Chiudi i selezionati
+There are no programs to close.|Não há programas para fechar.|Aucun programme à fermer.|Keine Programme zum Schließen.|Nessun programma da chiudere.
+Save your work first. Discord is left alone.|Salve seu trabalho antes. O Discord não é fechado.|Enregistre ton travail avant. Discord n'est pas touché.|Speichere vorher deine Arbeit. Discord bleibt offen.|Salva prima il tuo lavoro. Discord non viene toccato.
+You have not selected any.|Você não marcou nenhum.|Tu n'as rien coché.|Du hast nichts markiert.|Non hai selezionato nulla.
+Done. RAM has barely changed.|Pronto. A RAM quase não mudou.|Terminé. La RAM a à peine changé.|Fertig. Der RAM hat sich kaum verändert.|Fatto. La RAM è cambiata appena.
+Closing the programs you selected before playing…|Fechando os programas marcados antes de jogar…|Fermeture des programmes cochés avant de jouer…|Markierte Programme werden vor dem Spielen geschlossen…|Chiusura dei programmi selezionati prima di giocare…
+With the Menyoo mod|Com o mod Menyoo|Avec le mod Menyoo|Mit dem Mod Menyoo|Con il mod Menyoo
+With the Kerosene mod|Com o mod Kerosene|Avec le mod Kerosene|Mit dem Mod Kerosene|Con il mod Kerosene
+Open or close the menu|Abrir ou fechar o menu|Ouvrir ou fermer le menu|Menü öffnen oder schließen|Apri o chiudi il menu
+Free camera|Câmera livre|Caméra libre|Freie Kamera|Telecamera libera
+Fly through walls|Voar e atravessar paredes|Voler à travers les murs|Durch Wände fliegen|Vola attraverso i muri
+First person|Primeira pessoa|Première personne|Ego-Perspektive|Prima persona
+or|ou|ou|oder|o
+Make it yours|Deixe do seu jeito|Personnalise-le|Mach es zu deinem|Personalizzalo
+Put your pictures in the "fondos" folder and your music in "musica".|Coloque suas fotos na pasta "fondos" e sua música em "musica".|Mets tes photos dans le dossier « fondos » et ta musique dans « musica ».|Lege deine Bilder in „fondos“ und deine Musik in „musica“ ab.|Metti le tue foto nella cartella "fondos" e la musica in "musica".
+Music|Música|Musique|Musik|Musica
+Song|Canção|Chanson|Lied|Canzone
+Menu sounds|Sons do menu|Sons du menu|Menütöne|Suoni del menu
+Colours|Cores|Couleurs|Farben|Colori
+Show the intro on start|Mostrar a intro ao abrir|Afficher l'intro au démarrage|Intro beim Start zeigen|Mostra l'intro all'avvio
+Open when the PC starts|Abrir ao ligar o PC|Ouvrir au démarrage du PC|Beim PC-Start öffnen|Apri all'avvio del PC
+Controller vibration|Vibração do controle|Vibration de la manette|Controller-Vibration|Vibrazione del controller
+Come back here after the game|Voltar aqui ao fechar o jogo|Revenir ici après le jeu|Nach dem Spiel hierher zurück|Torna qui dopo il gioco
+Close selected programs when playing|Fechar os programas marcados ao jogar|Fermer les programmes cochés en jouant|Markierte Programme beim Spielen schließen|Chiudi i programmi selezionati quando giochi
+Muted|Mudo|Muet|Stumm|Muto
+No|Não|Non|Nein|No
+Yes|Sim|Oui|Ja|Sì
+Original menu song|Original do menu|Musique d'origine|Originalmusik|Originale del menu
+Day|Dia|Jour|Tag|Giorno
+Sunset|Pôr do sol|Coucher de soleil|Abend|Tramonto
+Night|Noite|Nuit|Nacht|Notte
+day|dia|jour|Tag|giorno
+sunset|pôr do sol|coucher de soleil|Abend|tramonto
+night|noite|nuit|Nacht|notte
+no mods|sem mods|sans mods|ohne Mods|senza mod
+No mods|Sem mods|Sans mods|Ohne Mods|Senza mod
+NEW|NOVO|NOUVEAU|NEU|NUOVO
+Turn all off|Desligar todos|Tout désactiver|Alle aus|Disattiva tutti
+Open folder|Abrir a pasta|Ouvrir le dossier|Ordner öffnen|Apri cartella
+Choose folder|Escolher pasta|Choisir le dossier|Ordner wählen|Scegli cartella
+Groups|Grupos|Groupes|Gruppen|Gruppi
+Copy your mods there and they show up here. They apply when the game opens.|Copie os mods para lá e eles aparecem aqui. Valem ao abrir o jogo.|Copie tes mods là-bas et ils apparaissent ici. Ils s'appliquent à l'ouverture du jeu.|Kopiere deine Mods dorthin, dann erscheinen sie hier. Sie gelten beim Start des Spiels.|Copia lì i mod e appariranno qui. Si applicano all'apertura del gioco.
+I can't find your game's mods folder. Choose it yourself.|Não encontro a pasta de mods do seu jogo. Escolha você.|Je ne trouve pas le dossier de mods du jeu. Choisis-le toi-même.|Ich finde den Mod-Ordner deines Spiels nicht. Wähle ihn selbst.|Non trovo la cartella dei mod del gioco. Sceglila tu.
+The folder is empty. Copy your mods there and they show up here.|A pasta está vazia. Copie os mods para lá e eles aparecem aqui.|Le dossier est vide. Copie tes mods là-bas et ils apparaissent ici.|Der Ordner ist leer. Kopiere deine Mods dorthin, dann erscheinen sie hier.|La cartella è vuota. Copia lì i mod e appariranno qui.
+Could not change it. Is the game open?|Não foi possível alterar. O jogo está aberto?|Impossible de changer. Le jeu est-il ouvert ?|Konnte nicht geändert werden. Ist das Spiel offen?|Non è stato possibile cambiarlo. Il gioco è aperto?
+Cheat menu|Menu de trapaças|Menu de triche|Cheat-Menü|Menu dei trucchi
+.asi mod|Mod .asi|Mod .asi|.asi-Mod|Mod .asi
+.dll file: a mod, or a part another mod needs|Arquivo .dll: um mod, ou uma peça que outro mod precisa|Fichier .dll : un mod, ou une pièce dont un autre mod a besoin|.dll-Datei: ein Mod oder ein Teil, den ein anderer Mod braucht|File .dll: un mod, o un pezzo che serve a un altro mod
+Mod groups|Grupos de mods|Groupes de mods|Mod-Gruppen|Gruppi di mod
+1 mod missing|Falta 1 mod|1 mod manquant|1 Mod fehlt|Manca 1 mod
+Save the current combination|Salvar a combinação atual|Enregistrer la combinaison actuelle|Aktuelle Kombination speichern|Salva la combinazione attuale
+Group deleted. The mods are still there.|Grupo apagado. Os mods continuam no lugar.|Groupe supprimé. Les mods sont toujours là.|Gruppe gelöscht. Die Mods sind noch da.|Gruppo eliminato. I mod sono ancora al loro posto.
+Turn on a mod first. "No mods" is already on the list.|Ligue um mod antes. "Sem mods" já está na lista.|Active d'abord un mod. « Sans mods » est déjà dans la liste.|Schalte zuerst einen Mod ein. „Ohne Mods“ steht schon in der Liste.|Attiva prima un mod. "Senza mod" è già nella lista.
+That combination is already saved.|Essa combinação já está salva.|Cette combinaison est déjà enregistrée.|Diese Kombination ist schon gespeichert.|Questa combinazione è già salvata.
+Saved.|Salvo.|Enregistré.|Gespeichert.|Salvato.
+Could not save.|Não foi possível salvar.|Impossible d'enregistrer.|Konnte nicht gespeichert werden.|Non è stato possibile salvare.
+Done. It applies when the game opens.|Pronto. Vale ao abrir o jogo.|C'est fait. Cela s'applique à l'ouverture du jeu.|Fertig. Gilt beim Start des Spiels.|Fatto. Si applica all'apertura del gioco.
+Done, but a mod is missing from the folder.|Pronto, mas falta um mod na pasta.|C'est fait, mais il manque un mod dans le dossier.|Fertig, aber ein Mod fehlt im Ordner.|Fatto, ma manca un mod nella cartella.
+Loading|Carregando|Chargement|Lädt|Caricamento
+Clean game, no mods|Jogo limpo, sem mods|Jeu d'origine, sans mods|Spiel ohne Mods|Gioco pulito, senza mod
+Still loading. The first time can take longer.|Ainda carregando. A primeira vez pode demorar mais.|Chargement en cours. La première fois peut être plus longue.|Lädt noch. Beim ersten Mal kann es länger dauern.|Sta ancora caricando. La prima volta può metterci di più.
+The game did not open|O jogo não abriu|Le jeu ne s'est pas ouvert|Das Spiel wurde nicht geöffnet|Il gioco non si è aperto
+The game closed suddenly|O jogo fechou de repente|Le jeu s'est fermé brusquement|Das Spiel wurde plötzlich beendet|Il gioco si è chiuso all'improvviso
+What happened|O que aconteceu|Ce qui s'est passé|Was passiert ist|Cosa è successo
+What you can do|O que você pode fazer|Ce que tu peux faire|Was du tun kannst|Cosa puoi fare
+A game is already open. Close it and try again.|Já há um jogo aberto. Feche e tente de novo.|Un jeu est déjà ouvert. Ferme-le et réessaie.|Es ist schon ein Spiel offen. Schließe es und versuche es erneut.|C'è già un gioco aperto. Chiudilo e riprova.
+I can't find the game file. If you moved it, remove it in "My games" and add it again.|Não encontro o arquivo do jogo. Se você o moveu, tire-o em "Meus jogos" e adicione de novo.|Je ne trouve pas le fichier du jeu. Si tu l'as déplacé, retire-le dans « Mes jeux » et ajoute-le à nouveau.|Ich finde die Spieldatei nicht. Wenn du sie verschoben hast, entferne sie in „Meine Spiele“ und füge sie neu hinzu.|Non trovo il file del gioco. Se lo hai spostato, toglilo da "I miei giochi" e aggiungilo di nuovo.
+The game closed before opening its window. Code|O jogo fechou antes de abrir a janela. Código|Le jeu s'est fermé avant d'ouvrir sa fenêtre. Code|Das Spiel wurde beendet, bevor sein Fenster erschien. Code|Il gioco si è chiuso prima di aprire la finestra. Codice
+It left no message.|Não deixou nenhuma mensagem.|Il n'a laissé aucun message.|Es hat keine Meldung hinterlassen.|Non ha lasciato alcun messaggio.
+Could not read arranque.log.|Não foi possível ler arranque.log.|Impossible de lire arranque.log.|arranque.log konnte nicht gelesen werden.|Impossibile leggere arranque.log.
+Windows won't let me save in this folder. Move the launcher folder somewhere else, such as Documents.|O Windows não me deixa salvar nesta pasta. Mova a pasta do launcher para outro lugar, como Documentos.|Windows ne me laisse pas enregistrer dans ce dossier. Déplace le dossier du launcher ailleurs, par exemple dans Documents.|Windows lässt mich in diesem Ordner nicht speichern. Verschiebe den Launcher-Ordner woandershin, zum Beispiel nach Dokumente.|Windows non mi lascia salvare in questa cartella. Sposta la cartella del launcher altrove, per esempio in Documenti.
+If you closed it from Task Manager, that is normal. If not, open it again and see if it happens again.|Se você o fechou pelo Gerenciador de Tarefas, é normal. Se não, abra de novo e veja se acontece outra vez.|Si tu l'as fermé depuis le Gestionnaire des tâches, c'est normal. Sinon, rouvre-le et regarde si cela se reproduit.|Wenn du es im Task-Manager beendet hast, ist das normal. Sonst öffne es erneut und schau, ob es wieder passiert.|Se lo hai chiuso da Gestione attività, è normale. Altrimenti riaprilo e guarda se succede ancora.
+The game ran out of memory.|O jogo ficou sem memória.|Le jeu a manqué de mémoire.|Dem Spiel ging der Speicher aus.|Il gioco ha esaurito la memoria.
+Close programs with Free up RAM before playing. If it happens again, raise the Windows page file or leave it on automatic.|Feche programas com Liberar RAM antes de jogar. Se acontecer de novo, aumente o arquivo de paginação do Windows ou deixe no automático.|Ferme des programmes avec Libérer la RAM avant de jouer. Si cela se reproduit, augmente le fichier d'échange de Windows ou laisse-le en automatique.|Schließe vor dem Spielen Programme mit „RAM freigeben“. Passiert es wieder, vergrößere die Windows-Auslagerungsdatei oder stelle sie auf automatisch.|Chiudi i programmi con Libera RAM prima di giocare. Se succede ancora, aumenta il file di paging di Windows o lascialo in automatico.
+The graphics card stopped responding mid-game.|A placa de vídeo parou de responder no meio do jogo.|La carte graphique a cessé de répondre en pleine partie.|Die Grafikkarte hat mitten im Spiel nicht mehr reagiert.|La scheda grafica ha smesso di rispondere durante la partita.
+Open it again: it is usually a one-off. If it happens again, remove any GPU overclock or undervolt and try without mods.|Abra de novo: costuma ser um caso isolado. Se acontecer outra vez, tire o overclock ou undervolt da placa de vídeo e teste sem mods.|Rouvre-le : c'est souvent isolé. Si cela se reproduit, retire l'overclock ou l'undervolt de la carte graphique et essaie sans mods.|Öffne es erneut: Meist ist es ein Einzelfall. Passiert es wieder, entferne Overclocking oder Undervolting der Grafikkarte und teste ohne Mods.|Riaprilo: di solito è un caso isolato. Se succede ancora, togli overclock o undervolt della scheda grafica e prova senza mod.
+Turn it off in Mods and play again. If that fixes it, look for a newer version of that mod.|Desligue-o em Mods e jogue de novo. Se resolver, procure uma versão mais nova desse mod.|Désactive-le dans Mods et rejoue. Si cela règle le problème, cherche une version plus récente de ce mod.|Schalte ihn unter Mods aus und spiele erneut. Hilft das, suche eine neuere Version dieses Mods.|Disattivalo in Mods e gioca di nuovo. Se così funziona, cerca una versione più recente di quel mod.
+That mod is the most likely cause. Turn it off in Mods and try again.|O mais provável é que seja esse mod. Desligue-o em Mods e tente de novo.|C'est très probablement ce mod. Désactive-le dans Mods et réessaie.|Wahrscheinlich liegt es an diesem Mod. Schalte ihn unter Mods aus und versuche es erneut.|Molto probabilmente è quel mod. Disattivalo in Mods e riprova.
+Open it again. If it happens again, restart the PC. If you just updated the driver, go back to the previous one.|Abra de novo. Se acontecer outra vez, reinicie o PC. Se você acabou de atualizar o driver, volte ao anterior.|Rouvre-le. Si cela se reproduit, redémarre le PC. Si tu viens de mettre à jour le pilote, reviens au précédent.|Öffne es erneut. Passiert es wieder, starte den PC neu. Hast du gerade den Treiber aktualisiert, kehre zum vorherigen zurück.|Riaprilo. Se succede ancora, riavvia il PC. Se hai appena aggiornato il driver, torna al precedente.
+XeSS, which creates the extra frames, has crashed.|O XeSS, que cria os quadros extras, falhou.|XeSS, qui crée les images supplémentaires, a planté.|XeSS, das die zusätzlichen Bilder erzeugt, ist abgestürzt.|XeSS, che crea i fotogrammi extra, è andato in crash.
+Open it again. If it happens again, turn off frame generation.|Abra de novo. Se acontecer outra vez, desligue a geração de quadros.|Rouvre-le. Si cela se reproduit, désactive la génération d'images.|Öffne es erneut. Passiert es wieder, schalte die Bildgenerierung aus.|Riaprilo. Se succede ancora, disattiva la generazione di fotogrammi.
+The game itself crashed, not the graphics card.|Foi o próprio jogo que falhou, não a placa de vídeo.|C'est le jeu lui-même qui a planté, pas la carte graphique.|Das Spiel selbst ist abgestürzt, nicht die Grafikkarte.|È andato in crash il gioco stesso, non la scheda grafica.
+Open it again. If it always happens in the same place, try without mods to see if one is to blame.|Abra de novo. Se acontecer sempre no mesmo lugar, teste sem mods para saber se é culpa de algum.|Rouvre-le. Si cela arrive toujours au même endroit, essaie sans mods pour voir si l'un d'eux est en cause.|Öffne es erneut. Passiert es immer an derselben Stelle, teste ohne Mods, ob einer schuld ist.|Riaprilo. Se succede sempre nello stesso punto, prova senza mod per capire se è colpa di uno di loro.
+Open it again. If it happens again, try without mods or with another version.|Abra de novo. Se acontecer outra vez, teste sem mods ou com outra versão.|Rouvre-le. Si cela se reproduit, essaie sans mods ou avec une autre version.|Öffne es erneut. Passiert es wieder, teste ohne Mods oder mit einer anderen Version.|Riaprilo. Se succede ancora, prova senza mod o con un'altra versione.
+Copy report|Copiar relatório|Copier le rapport|Bericht kopieren|Copia rapporto
+Report copied. Paste it where you ask for help.|Relatório copiado. Cole onde for pedir ajuda.|Rapport copié. Colle-le là où tu demandes de l'aide.|Bericht kopiert. Füge ihn dort ein, wo du um Hilfe bittest.|Rapporto copiato. Incollalo dove chiedi aiuto.
+Could not copy it. It is saved in informe.txt.|Não foi possível copiar. Está salvo em informe.txt.|Impossible de le copier. Il est enregistré dans informe.txt.|Konnte nicht kopiert werden. Er liegt in informe.txt.|Impossibile copiarlo. È salvato in informe.txt.
+Need help? Copy the report: it leaves out your name and folders.|Precisa de ajuda? Copie o relatório: ele não leva seu nome nem suas pastas.|Besoin d'aide ? Copie le rapport : il ne contient ni ton nom ni tes dossiers.|Brauchst du Hilfe? Kopiere den Bericht: ohne deinen Namen und deine Ordner.|Serve aiuto? Copia il rapporto: non contiene il tuo nome né le tue cartelle.
+Set picture|Pôr foto|Mettre une photo|Bild wählen|Metti foto
+Remove picture|Tirar foto|Retirer la photo|Bild entfernen|Togli foto
+Choose the picture for this game|Escolha a foto para este jogo|Choisis la photo de ce jeu|Wähle das Bild für dieses Spiel|Scegli la foto per questo gioco
+Pictures|Fotos|Photos|Bilder|Foto
+I can't open that picture. Try another .jpg or .png.|Não consigo abrir essa foto. Tente outra em .jpg ou .png.|Je ne peux pas ouvrir cette photo. Essaie une autre en .jpg ou .png.|Ich kann dieses Bild nicht öffnen. Versuche ein anderes (.jpg oder .png).|Non riesco ad aprire quella foto. Provane un'altra in .jpg o .png.
+Loading saved shaders|Carregando efeitos salvos|Chargement des effets enregistrés|Gespeicherte Effekte werden geladen|Caricamento degli effetti salvati
+Preparing shaders|Preparando efeitos|Préparation des effets|Effekte werden vorbereitet|Preparazione degli effetti
+Shaders ready|Efeitos prontos|Effets prêts|Effekte bereit|Effetti pronti
+Everything is ready. Opening the game…|Tudo pronto. Abrindo o jogo…|Tout est prêt. Ouverture du jeu…|Alles ist bereit. Das Spiel wird geöffnet…|È tutto pronto. Apertura del gioco…
+They were already prepared: nothing to compile.|Já estavam prontos: não há nada para compilar.|Ils étaient déjà prêts : rien à compiler.|Sie waren schon vorbereitet: nichts zu kompilieren.|Erano già pronti: non c'è nulla da compilare.
+Checking the saved shaders…|Verificando os efeitos salvos…|Vérification des effets enregistrés…|Gespeicherte Effekte werden geprüft…|Controllo degli effetti salvati…
+The game opens by itself when done.|O jogo abre sozinho ao terminar.|Le jeu s'ouvre tout seul à la fin.|Das Spiel öffnet sich danach von selbst.|Il gioco si apre da solo alla fine.
+Only done the first time and after a change. The game opens by itself when done.|Só é feito na primeira vez e após uma mudança. O jogo abre sozinho ao terminar.|Seulement la première fois et après un changement. Le jeu s'ouvre tout seul à la fin.|Nur beim ersten Mal und nach einer Änderung. Das Spiel öffnet sich danach von selbst.|Solo la prima volta e dopo una modifica. Il gioco si apre da solo alla fine.
+See the game now|Ver o jogo já|Voir le jeu maintenant|Spiel jetzt zeigen|Vedi subito il gioco
+Less than 1 minute left|Falta menos de 1 minuto|Moins d'une minute restante|Weniger als 1 Minute|Manca meno di 1 minuto
