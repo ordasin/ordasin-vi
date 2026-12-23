@@ -177,6 +177,10 @@ Run `fuente/compilar.cmd`. It uses the C# compiler that ships with Windows; ther
 Open an **Issue** and paste the text from **Copy report**. It removes your name and folders, but have a look before posting it.
 Translation fixes are welcome: they are all in `fuente/Idiomas.txt`.
 
+## Licence
+
+[MIT](LICENSE): you can use, change and share it, even in your own project, as long as you keep the copyright notice.
+
 ---
 
 ## Español
@@ -341,6 +345,10 @@ En **Ajustes > Colores**: día, atardecer, noche, neón y tormenta, o que cambie
 ### ¿Algo falla?
 
 Abre un **Issue** y pega el texto de **Copiar informe**. Quita tu nombre y tus carpetas, pero échale un vistazo antes de publicarlo.
+
+### Licencia
+
+[MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo, también en tu propio proyecto, si mantienes el aviso de autor.
 
 ---
 
