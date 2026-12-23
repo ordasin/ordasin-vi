@@ -12,26 +12,33 @@ A full-screen launcher for PC games. **[Español abajo](#español)**
 
 **No: the launcher closes when the game opens.** While you play it uses no RAM and no graphics card. Only a tiny script stays waiting for the game to close, and then it opens the launcher again (you can turn that off in Settings).
 
-With the menu open it does use some RAM and graphics card, because the background is animated.
+With the menu open it does use some RAM and graphics card, because the background is drawn live. If that bothers you, turn off **Settings > Realistic background**.
 
 ## What it does
 
 - **Universal:** made to work with any fork or port. It recognises the game whatever its program is called
 - **My games:** up to 5 games or versions, each with its own picture
+- **Realistic background:** sea, clouds, city and palm trees drawn live by your graphics card, by day, at sunset or at night, with glass panels
 - **Mods:** turn them on and off, and save groups to switch in one go. Nothing is deleted
+- **Install mods:** drop an `.asi`, a `.zip` or a folder on the window
+- **Find the faulty mod:** when the game crashes and you don't know why, it narrows it down in a few sessions
+- **FPS with and without mods:** see what each mod costs you
 - **Free up RAM:** closes only the programs you select. Discord is left alone
 - **Shader loading bar:** percentage and time left, if your larp version reports it
 - **Sessions:** time played, and real FPS read from the log larp leaves in the game folder
 - **12 trophies** for playing
-- **Crash help:** tells you why the game closed when it can, and copies a report to ask for help
+- **Crash help:** tells you why the game closed when it can, points at the mods you added since it last went well, and copies a report to ask for help
 - **Warnings** before you play if you are low on RAM or disk space, or if the graphics driver changed
 - Xbox controller, keyboard and mouse
 - English, Spanish, Portuguese, French, German and Italian
 
 | | |
 |---|---|
-| ![Mods](img/mods.png) | ![Trophies](img/trophies.png) |
-| ![Loading shaders](img/loading.png) | ![Crash help](img/crash.png) |
+| ![Night](img/night.png) | ![Day](img/day.png) |
+| ![Mods](img/mods.png) | ![Drop to install](img/drop.png) |
+| ![Crash help](img/crash.png) | ![Finding the faulty mod](img/search.png) |
+| ![FPS with and without mods](img/fps.png) | ![Trophies](img/trophies.png) |
+| ![Loading shaders](img/loading.png) | |
 
 ## How it works
 
@@ -44,6 +51,30 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **Mods:** it looks for the `mods` folder of your game. To turn a mod off it adds `.apagado` to its name, and removes it to turn it on again.
 - **FPS:** it reads them from the log larp writes. It does not hook into the game.
 - **Your data:** settings, sessions and trophies are text files in the launcher's own folder.
+
+## What's new in 1.4
+
+**New: realistic look**
+- The sea, sky and city are now drawn live by your graphics card: moving waves, clouds with volume, the moon, and city lights reflected in the water
+- Four moods: day, sunset, night and neon. It can follow the time of day
+- Glass panels that blur the background behind them, and a glint that runs around the selected button
+- The view moves slightly with the menu and the mouse, and the palm trees sway in the wind
+- On slower PCs it lowers its own quality and, if that is not enough, goes back to the old background
+
+**New: mods**
+- **Drop to install:** drop an `.asi`, a `.zip` or a folder on the window, or press **F** in Mods. If you already had that mod, the old one is kept in `mods-anteriores` and your settings are not touched
+- **Find fault:** turns on half of your mods, you play, you say whether it crashed, and it repeats until one is left. Then it turns that one off and leaves the others as they were
+- **A clue after a crash:** lists the mods you added or changed since the last session that went well, with a button to turn them off. It is a clue, not proof
+- **FPS with and without mods:** compares sessions where everything else was the same. It needs at least 2 sessions and 10 minutes on each side, and larp has to leave its log
+
+**Fixed**
+- The buttons under the mod list now move with left and right, and the ones on the crash screen in all four directions
+- Some `.bat` files made it read the wrong program name
+- Very short sessions said "This game does not report its FPS". Now they say they were too short to measure
+
+**Tested**
+- Played for real on one PC (RX 6600, 1440p) with one larp build: opens the game, steps aside, comes back and shows the right FPS
+- Not tested on a slow PC. If the background gives you trouble, turn it off in Settings and please open an Issue
 
 ## What's new in 1.3
 
@@ -76,17 +107,18 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **Your music:** put your songs in the `musica` folder (.mp3, .wav, .m4a or .wma) and pick one in **Settings**. You can change the volume or mute it with **M**
 - **Your backgrounds:** put your pictures in the `fondos` folder (.jpg or .png)
 - **A picture for each game:** in **My games**, press **F** (or **X** on the controller)
-- **Colours:** day, sunset, night and neon, or let them change with the time of day
+- **Colours:** day, sunset, night and neon, or let them change with the time of day. They change the realistic background too
 
 ## Good to know
 
 - The .exe is not signed, so Windows may warn you the first time.
 - It does not connect to the internet and saves everything in its own folder.
+- Only install mods from sites you trust: the launcher copies them, it cannot tell whether they are safe.
 - To remove it, turn off "Open when the PC starts" in Settings if you used it, and delete the folder.
 
 ## Build it yourself
 
-Run `fuente/compilar.cmd`. It uses the C# compiler that ships with Windows; there is nothing to install.
+Run `fuente/compilar.cmd`. It uses the C# compiler that ships with Windows; there is nothing to install. The background is in `fuente/realista`: `mar.hlsl` is the sea and the sky, and `piezas.py` creates the city, the palm trees and the waves. No photos or game files are used.
 
 ## Something wrong?
 
@@ -107,18 +139,22 @@ Un launcher a pantalla completa para juegos de PC.
 
 **No: el launcher se cierra cuando se abre el juego.** Mientras juegas no gasta RAM ni gráfica. Solo queda un script mínimo esperando a que cierres el juego, y entonces vuelve a abrir el launcher (se puede quitar en Ajustes).
 
-Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo es animado.
+Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dibuja en directo. Si te molesta, quita **Ajustes > Fondo realista**.
 
 ### Qué hace
 
 - **Universal:** pensado para funcionar con cualquier fork o port. Reconoce el juego se llame como se llame su programa
 - **Mis juegos:** hasta 5 juegos o versiones, cada uno con su foto
+- **Fondo realista:** mar, nubes, ciudad y palmeras dibujados en directo por tu gráfica, de día, al atardecer o de noche, con paneles de cristal
 - **Mods:** los enciende y apaga, y guarda grupos para cambiarlos de golpe. No borra nada
+- **Instalar mods:** suelta en la ventana un `.asi`, un `.zip` o una carpeta
+- **Buscar el mod que falla:** cuando el juego se cierra y no sabes por qué, lo encuentra en unas pocas partidas
+- **FPS con y sin mods:** mira cuánto te cuesta cada mod
 - **Liberar RAM:** cierra solo los programas que tú marques. Discord no se toca
 - **Barra de carga de efectos:** porcentaje y tiempo que falta, si tu versión de larp lo da
 - **Partidas:** tiempo jugado y FPS reales, leídos del registro que larp deja en la carpeta del juego
 - **12 trofeos** por jugar
-- **Ayuda si se cierra el juego:** te dice por qué cuando puede saberlo, y copia un informe para pedir ayuda
+- **Ayuda si se cierra el juego:** te dice por qué cuando puede saberlo, señala los mods que has puesto desde la última vez que fue bien, y copia un informe para pedir ayuda
 - **Avisos** antes de jugar si te queda poca RAM o poco disco, o si ha cambiado el driver de la gráfica
 - Mando de Xbox, teclado y ratón
 - Español, inglés, portugués, francés, alemán e italiano
@@ -134,6 +170,30 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo es ani
 - **Mods:** busca la carpeta `mods` de tu juego. Para apagar un mod le añade `.apagado` al nombre, y se lo quita para encenderlo.
 - **FPS:** los lee del registro que escribe larp. No se mete dentro del juego.
 - **Tus datos:** los ajustes, las partidas y los trofeos son archivos de texto en la carpeta del launcher.
+
+### Novedades de la 1.4
+
+**Nuevo: aspecto realista**
+- El mar, el cielo y la ciudad los dibuja ahora tu gráfica en directo: olas que se mueven, nubes con volumen, la luna y las luces de la ciudad reflejadas en el agua
+- Cuatro ambientes: día, atardecer, noche y neón. Puede cambiar solo según la hora
+- Paneles de cristal que desenfocan el fondo, y un brillo que recorre el botón elegido
+- La vista se mueve un poco con el menú y con el ratón, y las palmeras se mecen con el viento
+- En PC flojos baja solo la calidad y, si no basta, vuelve al fondo de antes
+
+**Nuevo: mods**
+- **Soltar para instalar:** suelta en la ventana un `.asi`, un `.zip` o una carpeta, o pulsa **F** en Mods. Si ya tenías ese mod, guarda el anterior en `mods-anteriores` y respeta tus ajustes
+- **Buscar fallo:** enciende la mitad de tus mods, juegas, le dices si ha fallado, y repite hasta que queda uno. Entonces apaga ese y deja los demás como estaban
+- **Una pista tras un cierre:** te dice qué mods has puesto o cambiado desde la última partida que fue bien, con un botón para apagarlos. Es una pista, no una prueba
+- **FPS con y sin mods:** compara partidas en las que todo lo demás era igual. Hacen falta al menos 2 partidas y 10 minutos por lado, y que larp deje su registro
+
+**Corregido**
+- Los botones de debajo de la lista de mods se mueven con izquierda y derecha, y los de la pantalla de cierre en las cuatro direcciones
+- Con algunos `.bat` leía mal el nombre del programa
+- Las partidas muy cortas decían "Este juego no dice sus FPS". Ahora dicen que fueron muy cortas para medirlos
+
+**Probado**
+- Jugado de verdad en un PC (RX 6600, 1440p) con una versión de larp: abre el juego, se quita, vuelve y enseña bien los FPS
+- Sin probar en un PC flojo. Si el fondo te da problemas, quítalo en Ajustes y abre un Issue, por favor
 
 ### Novedades de la 1.3
 
@@ -166,12 +226,13 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo es ani
 - **Tu música:** mete tus canciones en la carpeta `musica` (.mp3, .wav, .m4a o .wma) y elige una en **Ajustes**. Puedes cambiar el volumen o silenciarla con **M**
 - **Tus fondos:** mete tus fotos en la carpeta `fondos` (.jpg o .png)
 - **Una foto para cada juego:** en **Mis juegos**, pulsa **F** (o **X** en el mando)
-- **Colores:** día, atardecer, noche y neón, o que cambien según la hora
+- **Colores:** día, atardecer, noche y neón, o que cambien según la hora. También cambian el fondo realista
 
 ### Conviene saber
 
 - El .exe no está firmado: Windows puede avisar la primera vez.
 - No se conecta a internet y lo guarda todo en su propia carpeta.
+- Instala solo mods de sitios de los que te fíes: el launcher los copia, no puede saber si son seguros.
 - Para quitarlo, desactiva "Abrir al encender el PC" en Ajustes si lo usaste y borra la carpeta.
 
 ### ¿Algo falla?

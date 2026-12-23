@@ -20,3 +20,9 @@ fondos/*
 !fondos/LEEME.txt
 musica/*
 !musica/LEEME.txt
+mods-jugando.txt
+mods-bien-*.txt
+busca-*.txt
+mods-anteriores/
+instalando.tmp/
+cancion.txt
