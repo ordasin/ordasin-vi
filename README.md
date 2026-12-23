@@ -4,7 +4,7 @@ A full-screen launcher for PC games. **[Español abajo](#español)**
 
 ![Video](img/video.webp)
 
-[▶ Watch it with sound](img/video.mp4)
+[▶ Watch it with sound](https://github.com/user-attachments/assets/fa1be63d-a233-4b67-918c-59e565603d73)
 
 ## [⬇ Download the ZIP](https://github.com/ordasin/ordasin-vi/raw/descargas/ORDASIN-VI-launcher.zip)
 
@@ -193,7 +193,7 @@ Translation fixes are welcome: they are all in `fuente/Idiomas.txt`.
 
 ## Español
 
-Un launcher a pantalla completa para juegos de PC. **[▶ Ver el vídeo con sonido](img/video.mp4)**
+Un launcher a pantalla completa para juegos de PC. **[▶ Ver el vídeo con sonido](https://github.com/user-attachments/assets/fa1be63d-a233-4b67-918c-59e565603d73)**
 
 ### [⬇ Descargar el ZIP](https://github.com/ordasin/ordasin-vi/raw/descargas/ORDASIN-VI-launcher.zip)
 
