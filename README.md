@@ -17,6 +17,7 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 ## What it does
 
 - **Universal:** made to work with any fork or port. It recognises the game whatever its program is called
+- **Your pictures and your music:** [how to add them](#use-your-own-pictures-and-music)
 - **My games:** up to 5 games or versions, each with its own picture
 - **Realistic background:** sea, clouds, city and palm trees drawn live by your graphics card, by day, at sunset or at night, with glass panels
 - **Mods:** turn them on and off, and save groups to switch in one go. Nothing is deleted
@@ -102,12 +103,26 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 2. Open `ORDASIN VI.exe`, press **PLAY** and choose the file you open your game with (.exe, .bat, .cmd or .ps1).
 3. Press **PLAY** again.
 
-## Make it yours
+## Use your own pictures and music
 
-- **Your music:** put your songs in the `musica` folder (.mp3, .wav, .m4a or .wma) and pick one in **Settings**. You can change the volume or mute it with **M**
-- **Your backgrounds:** put your pictures in the `fondos` folder (.jpg or .png)
-- **A picture for each game:** in **My games**, press **F** (or **X** on the controller)
-- **Colours:** day, sunset, night and neon, or let them change with the time of day. They change the realistic background too
+**Your pictures as the background**
+1. Open the launcher folder and put your pictures in `fondos` (.jpg or .png). 1920x1080 or larger looks best.
+2. Close the launcher and open it again. They change by themselves every few seconds; it uses the 30 newest.
+
+Your pictures are shown instead of the realistic background. To get it back, take them out of `fondos`.
+
+**Your music**
+1. Put your songs in the `musica` folder (.mp3, .wav, .m4a or .wma).
+2. Close the launcher and open it again.
+3. Go to **Settings > Song** and pick one with left and right. The volume is just above, and **M** mutes it (**X** on the controller).
+
+**A picture for each game**
+1. Go to **My games** and move to the game.
+2. Press **F** (**X** on the controller) and choose the picture. The launcher keeps its own copy. Press it again to remove it.
+
+**Colours**
+
+In **Settings > Colours**: day, sunset, night and neon, or let them change with the time of day. They change the realistic background too.
 
 ## Good to know
 
@@ -144,6 +159,7 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 ### Qué hace
 
 - **Universal:** pensado para funcionar con cualquier fork o port. Reconoce el juego se llame como se llame su programa
+- **Tus imágenes y tu música:** [cómo ponerlas](#pon-tus-imágenes-y-tu-música)
 - **Mis juegos:** hasta 5 juegos o versiones, cada uno con su foto
 - **Fondo realista:** mar, nubes, ciudad y palmeras dibujados en directo por tu gráfica, de día, al atardecer o de noche, con paneles de cristal
 - **Mods:** los enciende y apaga, y guarda grupos para cambiarlos de golpe. No borra nada
@@ -221,12 +237,26 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 2. Abre `ORDASIN VI.exe`, pulsa **JUGAR** y elige el archivo con el que abres tu juego (.exe, .bat, .cmd o .ps1).
 3. Vuelve a pulsar **JUGAR**.
 
-### Ponlo a tu gusto
+### Pon tus imágenes y tu música
 
-- **Tu música:** mete tus canciones en la carpeta `musica` (.mp3, .wav, .m4a o .wma) y elige una en **Ajustes**. Puedes cambiar el volumen o silenciarla con **M**
-- **Tus fondos:** mete tus fotos en la carpeta `fondos` (.jpg o .png)
-- **Una foto para cada juego:** en **Mis juegos**, pulsa **F** (o **X** en el mando)
-- **Colores:** día, atardecer, noche y neón, o que cambien según la hora. También cambian el fondo realista
+**Tus imágenes de fondo**
+1. Abre la carpeta del launcher y mete tus imágenes en `fondos` (.jpg o .png). Mejor de 1920x1080 o más.
+2. Cierra el launcher y vuelve a abrirlo. Van cambiando solas cada pocos segundos; usa las 30 más nuevas.
+
+Tus imágenes se ven en lugar del fondo realista. Para recuperarlo, sácalas de `fondos`.
+
+**Tu música**
+1. Mete tus canciones en la carpeta `musica` (.mp3, .wav, .m4a o .wma).
+2. Cierra el launcher y vuelve a abrirlo.
+3. Ve a **Ajustes > Canción** y elige una con izquierda y derecha. El volumen está justo encima, y con **M** se silencia (**X** en el mando).
+
+**Una foto para cada juego**
+1. Entra en **Mis juegos** y ponte encima del juego.
+2. Pulsa **F** (**X** en el mando) y elige la foto. El launcher guarda su propia copia. Si lo pulsas otra vez, la quita.
+
+**Colores**
+
+En **Ajustes > Colores**: día, atardecer, noche y neón, o que cambien según la hora. También cambian el fondo realista.
 
 ### Conviene saber
 
