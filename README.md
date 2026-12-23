@@ -57,6 +57,12 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **FPS:** it reads them from the log larp writes. It does not hook into the game.
 - **Your data:** settings, sessions and trophies are text files in the launcher's own folder.
 
+## What's new in 1.5.2
+
+**Fixed**
+- With XeSS frame generation, a 5-second stretch was left out of the FPS and stutter count if even one frame had no data, so some stutters were missing. Now it counts when most of its frames are gameplay. Loading is still left out
+- Sessions already saved keep their old numbers
+
 ## What's new in 1.5.1
 
 **Fixed**
@@ -235,6 +241,12 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 - **Mods:** busca la carpeta `mods` de tu juego. Para apagar un mod le añade `.apagado` al nombre, y se lo quita para encenderlo.
 - **FPS:** los lee del registro que escribe larp. No se mete dentro del juego.
 - **Tus datos:** los ajustes, las partidas y los trofeos son archivos de texto en la carpeta del launcher.
+
+### Novedades de la 1.5.2
+
+**Corregido**
+- Con la generación de fotogramas XeSS, un tramo de 5 segundos no contaba para los FPS ni los tirones si un solo fotograma no tenía datos, así que faltaban tirones. Ahora cuenta si la mayoría de sus fotogramas son de juego. Las cargas siguen fuera
+- Las partidas ya guardadas conservan sus números
 
 ### Novedades de la 1.5.1
 
