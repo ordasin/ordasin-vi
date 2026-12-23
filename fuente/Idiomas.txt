@@ -144,7 +144,7 @@ Close selected programs when playing|Fechar os programas marcados ao jogar|Ferme
 Muted|Mudo|Muet|Stumm|Muto
 No|Não|Non|Nein|No
 Yes|Sim|Oui|Ja|Sì
-Original menu song|Original do menu|Musique d'origine|Originalmusik|Originale del menu
+Marea lunar|Marea lunar|Marea lunar|Marea lunar|Marea lunar
 Day|Dia|Jour|Tag|Giorno
 Sunset|Pôr do sol|Coucher de soleil|Abend|Tramonto
 Night|Noite|Nuit|Nacht|Notte
@@ -288,3 +288,7 @@ Choose the mods folder first|Escolha antes a pasta de mods|Choisis d'abord le do
 Finish the search first|Termine antes a busca|Termine d'abord la recherche|Beende zuerst die Suche|Termina prima la ricerca
 Realistic background|Fundo realista|Fond réaliste|Realistischer Hintergrund|Sfondo realistico
 Too short to measure the FPS|Curta demais para medir os FPS|Trop courte pour mesurer les FPS|Zu kurz, um die FPS zu messen|Troppo corta per misurare gli FPS
+Storm|Tempestade|Orage|Gewitter|Tempesta
+storm|tempestade|orage|Gewitter|tempesta
+Y O U R   G A M E S   O N   Y O U R   P C|O S   T E U S   J O G O S   N O   P C|T E S   J E U X   S U R   T O N   P C|D E I N E   S P I E L E   A M   P C|I   T U O I   G I O C H I   S U L   P C
+Effects|Efeitos|Effets|Effekte|Effetti

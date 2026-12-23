@@ -12,14 +12,14 @@ A full-screen launcher for PC games. **[Español abajo](#español)**
 
 **No: the launcher closes when the game opens.** While you play it uses no RAM and no graphics card. Only a tiny script stays waiting for the game to close, and then it opens the launcher again (you can turn that off in Settings).
 
-With the menu open it does use some RAM and graphics card, because the background is drawn live. If that bothers you, turn off **Settings > Realistic background**.
+With the menu open it does use some RAM and graphics card, because the background is drawn live. If that bothers you, turn off **Settings > Effects** or **Settings > Realistic background**.
 
 ## What it does
 
 - **Universal:** made to work with any fork or port. It recognises the game whatever its program is called
 - **Your pictures and your music:** [how to add them](#use-your-own-pictures-and-music)
-- **My games:** up to 5 games or versions, each with its own picture
-- **Realistic background:** sea, clouds, city and palm trees drawn live by your graphics card, by day, at sunset or at night, with glass panels
+- **My games:** up to 5 games or versions, each with its own cover
+- **Realistic background:** sea, clouds, city and palm trees drawn live by your graphics card, by day, at sunset, at night or in a storm, with gulls, boats and glass panels
 - **Mods:** turn them on and off, and save groups to switch in one go. Nothing is deleted
 - **Install mods:** drop an `.asi`, a `.zip` or a folder on the window
 - **Find the faulty mod:** when the game crashes and you don't know why, it narrows it down in a few sessions
@@ -30,16 +30,17 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **12 trophies** for playing
 - **Crash help:** tells you why the game closed when it can, points at the mods you added since it last went well, and copies a report to ask for help
 - **Warnings** before you play if you are low on RAM or disk space, or if the graphics driver changed
-- Xbox controller, keyboard and mouse
+- Xbox, PS5 and PS4 controllers, keyboard and mouse
 - English, Spanish, Portuguese, French, German and Italian
 
 | | |
 |---|---|
-| ![Night](img/night.png) | ![Day](img/day.png) |
+| ![Storm](img/storm.png) | ![My games](img/games.png) |
+| ![Night](img/night.png) | ![Settings, by day](img/day.png) |
+| ![PlayStation buttons](img/playstation.png) | ![Loading shaders](img/loading.png) |
 | ![Mods](img/mods.png) | ![Drop to install](img/drop.png) |
 | ![Crash help](img/crash.png) | ![Finding the faulty mod](img/search.png) |
 | ![FPS with and without mods](img/fps.png) | ![Trophies](img/trophies.png) |
-| ![Loading shaders](img/loading.png) | |
 
 ## How it works
 
@@ -52,6 +53,42 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **Mods:** it looks for the `mods` folder of your game. To turn a mod off it adds `.apagado` to its name, and removes it to turn it on again.
 - **FPS:** it reads them from the log larp writes. It does not hook into the game.
 - **Your data:** settings, sessions and trophies are text files in the launcher's own folder.
+
+## What's new in 1.5
+
+**New: storm and living background**
+- **Storm:** a fifth mood, with lightning, rain, drops on the glass and thunder. With colours following the time of day, it shows up by itself one night in three
+- **The city is alive:** gulls, boats, a plane, shooting stars, neon beams and floating lights
+- **More movement:** the camera moves closer when you enter a menu, sparks on **PLAY** and a sweep between screens
+- **New opening intro,** with its own sound
+- **Effects: Yes / No** switch in Settings, to remove all those animations. They also turn themselves off if your PC struggles
+
+**New: My games with covers**
+- Each game has a cover with its name, sessions, time played and FPS. The launcher draws it by itself, or you can use your own picture
+
+**New: PS5 and PS4 controllers**
+- DualSense, DualSense Edge and DualShock 4, by cable or Bluetooth, with nothing to install
+- The launcher shows ✕ ○ □ △ by itself when you use one, and goes back to A B X Y with an Xbox controller
+
+**New: music**
+- New main song, "Marea lunar", and two more to choose from: "Costa de neón" and "Original del menú". All made for this launcher
+
+**Fixed**
+- The text under the title is now "Your games on your PC"
+- The mouse wheel did nothing in My games. Now it moves through the list
+- My games is also moved with left and right
+
+**Tested**
+- 148 automatic checks and several launches with a test program. On an RX 6600 the menu runs at 67 to 99 FPS at 1080p
+- **PlayStation controllers have not been tested on a real one yet,** and they do not vibrate. If yours fails, please open an Issue and say which one it is and whether it uses cable or Bluetooth
+- Not tested on a slow PC. If the background gives you trouble, turn off **Effects** first, and then **Realistic background**
+
+**How to use what's new**
+- **Storm:** Settings > Colours, left or right until **Storm**. Thunder follows the **Menu sounds** volume
+- **Effects:** Settings > Effects, the last row
+- **Songs:** Settings > Song, left or right
+- **Covers:** in My games, press **F** (**X** on Xbox, **□** on PlayStation) to use your own picture. Press it again to go back to the automatic one
+- **PS5 or PS4 controller:** connect it to Windows by cable or Bluetooth and open the launcher. **✕** accept, **○** back, **□** mute, **△** remove from the list. It is only for the launcher: inside the game it depends on your version
 
 ## What's new in 1.4
 
@@ -114,15 +151,15 @@ Your pictures are shown instead of the realistic background. To get it back, tak
 **Your music**
 1. Put your songs in the `musica` folder (.mp3, .wav, .m4a or .wma).
 2. Close the launcher and open it again.
-3. Go to **Settings > Song** and pick one with left and right. The volume is just above, and **M** mutes it (**X** on the controller).
+3. Go to **Settings > Song** and pick one with left and right. The volume is just above, and **M** mutes it (**X** on an Xbox controller, **□** on a PlayStation one).
 
 **A picture for each game**
 1. Go to **My games** and move to the game.
-2. Press **F** (**X** on the controller) and choose the picture. The launcher keeps its own copy. Press it again to remove it.
+2. Press **F** (**X** on Xbox, **□** on PlayStation) and choose the picture. The launcher keeps its own copy. Press it again to remove it.
 
 **Colours**
 
-In **Settings > Colours**: day, sunset, night and neon, or let them change with the time of day. They change the realistic background too.
+In **Settings > Colours**: day, sunset, night, neon and storm, or let them change with the time of day. They change the realistic background too.
 
 ## Good to know
 
@@ -133,7 +170,7 @@ In **Settings > Colours**: day, sunset, night and neon, or let them change with 
 
 ## Build it yourself
 
-Run `fuente/compilar.cmd`. It uses the C# compiler that ships with Windows; there is nothing to install. The background is in `fuente/realista`: `mar.hlsl` is the sea and the sky, and `piezas.py` creates the city, the palm trees and the waves. No photos or game files are used.
+Run `fuente/compilar.cmd`. It uses the C# compiler that ships with Windows; there is nothing to install. The background is in `fuente/realista`: `mar.hlsl` is the sea and the sky, `piezas.py` creates the city, the palm trees and the waves, and `cancion.py`, `cancion2.py` and `sonidos.py` create the music and the sounds. No photos or game files are used.
 
 ## Something wrong?
 
@@ -154,14 +191,14 @@ Un launcher a pantalla completa para juegos de PC.
 
 **No: el launcher se cierra cuando se abre el juego.** Mientras juegas no gasta RAM ni gráfica. Solo queda un script mínimo esperando a que cierres el juego, y entonces vuelve a abrir el launcher (se puede quitar en Ajustes).
 
-Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dibuja en directo. Si te molesta, quita **Ajustes > Fondo realista**.
+Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dibuja en directo. Si te molesta, quita **Ajustes > Efectos** o **Ajustes > Fondo realista**.
 
 ### Qué hace
 
 - **Universal:** pensado para funcionar con cualquier fork o port. Reconoce el juego se llame como se llame su programa
 - **Tus imágenes y tu música:** [cómo ponerlas](#pon-tus-imágenes-y-tu-música)
-- **Mis juegos:** hasta 5 juegos o versiones, cada uno con su foto
-- **Fondo realista:** mar, nubes, ciudad y palmeras dibujados en directo por tu gráfica, de día, al atardecer o de noche, con paneles de cristal
+- **Mis juegos:** hasta 5 juegos o versiones, cada uno con su portada
+- **Fondo realista:** mar, nubes, ciudad y palmeras dibujados en directo por tu gráfica, de día, al atardecer, de noche o con tormenta, con gaviotas, barcos y paneles de cristal
 - **Mods:** los enciende y apaga, y guarda grupos para cambiarlos de golpe. No borra nada
 - **Instalar mods:** suelta en la ventana un `.asi`, un `.zip` o una carpeta
 - **Buscar el mod que falla:** cuando el juego se cierra y no sabes por qué, lo encuentra en unas pocas partidas
@@ -172,7 +209,7 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 - **12 trofeos** por jugar
 - **Ayuda si se cierra el juego:** te dice por qué cuando puede saberlo, señala los mods que has puesto desde la última vez que fue bien, y copia un informe para pedir ayuda
 - **Avisos** antes de jugar si te queda poca RAM o poco disco, o si ha cambiado el driver de la gráfica
-- Mando de Xbox, teclado y ratón
+- Mandos de Xbox, PS5 y PS4, teclado y ratón
 - Español, inglés, portugués, francés, alemán e italiano
 
 ### Cómo funciona
@@ -186,6 +223,42 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 - **Mods:** busca la carpeta `mods` de tu juego. Para apagar un mod le añade `.apagado` al nombre, y se lo quita para encenderlo.
 - **FPS:** los lee del registro que escribe larp. No se mete dentro del juego.
 - **Tus datos:** los ajustes, las partidas y los trofeos son archivos de texto en la carpeta del launcher.
+
+### Novedades de la 1.5
+
+**Nuevo: tormenta y fondo con vida**
+- **Tormenta:** un quinto ambiente, con rayos, lluvia, gotas en el cristal y truenos. Con los colores según la hora, sale sola una noche de cada tres
+- **La ciudad se mueve:** gaviotas, barcos, un avión, estrellas fugaces, haces de neón y luces flotando
+- **Más movimiento:** la cámara se acerca al entrar en un menú, saltan chispas en **JUGAR** y hay un barrido entre pantallas
+- **Intro nueva al abrir,** con su propio sonido
+- **Efectos: Sí / No** en Ajustes, para quitar todas esas animaciones. También se quitan solas si a tu PC le cuesta
+
+**Nuevo: Mis juegos con portadas**
+- Cada juego tiene una portada con su nombre, partidas, tiempo jugado y FPS. La dibuja el launcher solo, o puedes poner tu foto
+
+**Nuevo: mandos de PS5 y PS4**
+- DualSense, DualSense Edge y DualShock 4, por cable o Bluetooth, sin instalar nada
+- El launcher enseña solo ✕ ○ □ △ cuando usas uno, y vuelve a A B X Y con el de Xbox
+
+**Nuevo: música**
+- Canción principal nueva, "Marea lunar", y dos más para elegir: "Costa de neón" y "Original del menú". Todas hechas para este launcher
+
+**Corregido**
+- El texto de debajo del título ahora es "Tus juegos en tu PC"
+- La rueda del ratón no hacía nada en Mis juegos. Ahora se mueve por la lista
+- Mis juegos también se mueve con izquierda y derecha
+
+**Probado**
+- 148 pruebas automáticas y varios arranques con un programa de prueba. En una RX 6600 el menú va entre 67 y 99 FPS a 1080p
+- **Los mandos de PlayStation aún no se han probado con uno de verdad,** y no vibran. Si el tuyo falla, abre un Issue y di cuál es y si va por cable o Bluetooth
+- Sin probar en un PC flojo. Si el fondo te da problemas, quita primero **Efectos** y luego **Fondo realista**
+
+**Cómo se usa lo nuevo**
+- **Tormenta:** Ajustes > Colores, izquierda o derecha hasta **Tormenta**. Los truenos siguen el volumen de **Sonidos del menú**
+- **Efectos:** Ajustes > Efectos, la última fila
+- **Canciones:** Ajustes > Canción, izquierda o derecha
+- **Portadas:** en Mis juegos, pulsa **F** (**X** en Xbox, **□** en PlayStation) para poner tu foto. Si lo pulsas otra vez, vuelve la automática
+- **Mando de PS5 o PS4:** conéctalo a Windows por cable o Bluetooth y abre el launcher. **✕** aceptar, **○** volver, **□** silenciar, **△** quitar de la lista. Es solo para el launcher: dentro del juego depende de tu versión
 
 ### Novedades de la 1.4
 
@@ -248,15 +321,15 @@ Tus imágenes se ven en lugar del fondo realista. Para recuperarlo, sácalas de 
 **Tu música**
 1. Mete tus canciones en la carpeta `musica` (.mp3, .wav, .m4a o .wma).
 2. Cierra el launcher y vuelve a abrirlo.
-3. Ve a **Ajustes > Canción** y elige una con izquierda y derecha. El volumen está justo encima, y con **M** se silencia (**X** en el mando).
+3. Ve a **Ajustes > Canción** y elige una con izquierda y derecha. El volumen está justo encima, y con **M** se silencia (**X** en el mando de Xbox, **□** en el de PlayStation).
 
 **Una foto para cada juego**
 1. Entra en **Mis juegos** y ponte encima del juego.
-2. Pulsa **F** (**X** en el mando) y elige la foto. El launcher guarda su propia copia. Si lo pulsas otra vez, la quita.
+2. Pulsa **F** (**X** en Xbox, **□** en PlayStation) y elige la foto. El launcher guarda su propia copia. Si lo pulsas otra vez, la quita.
 
 **Colores**
 
-En **Ajustes > Colores**: día, atardecer, noche y neón, o que cambien según la hora. También cambian el fondo realista.
+En **Ajustes > Colores**: día, atardecer, noche, neón y tormenta, o que cambien según la hora. También cambian el fondo realista.
 
 ### Conviene saber
 
