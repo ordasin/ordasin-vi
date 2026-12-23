@@ -2,7 +2,9 @@
 
 A full-screen launcher for PC games. **[Español abajo](#español)**
 
-![Menu](img/menu.png)
+![Video](img/video.webp)
+
+[▶ Watch it with sound](img/video.mp4)
 
 ## [⬇ Download the ZIP](https://github.com/ordasin/ordasin-vi/raw/descargas/ORDASIN-VI-launcher.zip)
 
@@ -35,12 +37,13 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 
 | | |
 |---|---|
-| ![Storm](img/storm.png) | ![My games](img/games.png) |
-| ![Night](img/night.png) | ![Settings, by day](img/day.png) |
-| ![PlayStation buttons](img/playstation.png) | ![Loading shaders](img/loading.png) |
+| ![Menu](img/menu.png) | ![Storm](img/storm.png) |
+| ![My games](img/games.png) | ![Night](img/night.png) |
+| ![Settings, by day](img/day.png) | ![PlayStation buttons](img/playstation.png) |
 | ![Mods](img/mods.png) | ![Drop to install](img/drop.png) |
 | ![Crash help](img/crash.png) | ![Finding the faulty mod](img/search.png) |
 | ![FPS with and without mods](img/fps.png) | ![Trophies](img/trophies.png) |
+| ![Loading shaders](img/loading.png) |  |
 
 ## How it works
 
@@ -53,6 +56,11 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **Mods:** it looks for the `mods` folder of your game. To turn a mod off it adds `.apagado` to its name, and removes it to turn it on again.
 - **FPS:** it reads them from the log larp writes. It does not hook into the game.
 - **Your data:** settings, sessions and trophies are text files in the launcher's own folder.
+
+## What's new in 1.5.1
+
+**Fixed**
+- The intro said "Pulsa cualquier botón para saltar" in Spanish in every language. Now it is translated
 
 ## What's new in 1.5
 
@@ -185,7 +193,7 @@ Translation fixes are welcome: they are all in `fuente/Idiomas.txt`.
 
 ## Español
 
-Un launcher a pantalla completa para juegos de PC.
+Un launcher a pantalla completa para juegos de PC. **[▶ Ver el vídeo con sonido](img/video.mp4)**
 
 ### [⬇ Descargar el ZIP](https://github.com/ordasin/ordasin-vi/raw/descargas/ORDASIN-VI-launcher.zip)
 
@@ -227,6 +235,11 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 - **Mods:** busca la carpeta `mods` de tu juego. Para apagar un mod le añade `.apagado` al nombre, y se lo quita para encenderlo.
 - **FPS:** los lee del registro que escribe larp. No se mete dentro del juego.
 - **Tus datos:** los ajustes, las partidas y los trofeos son archivos de texto en la carpeta del launcher.
+
+### Novedades de la 1.5.1
+
+**Corregido**
+- La intro decía "Pulsa cualquier botón para saltar" en español en todos los idiomas. Ahora está traducido
 
 ### Novedades de la 1.5
 
