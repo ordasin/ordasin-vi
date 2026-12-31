@@ -26,6 +26,7 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 - **Install mods:** drop an `.asi`, a `.zip` or a folder on the window
 - **Find the faulty mod:** when the game crashes and you don't know why, it narrows it down in a few sessions
 - **FPS with and without mods:** see what each mod costs you
+- **Servers:** the public servers of [AmericasM](https://americasm.tech), a separate multiplayer program. Pick one and AmericasM opens and joins it. The list is only asked for when you open the page
 - **Free up RAM:** closes only the programs you select. Discord is left alone
 - **Shader loading bar:** percentage and time left, if your larp version reports it
 - **Sessions:** time played, and real FPS read from the log larp leaves in the game folder
@@ -43,7 +44,7 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 | ![Mods](img/mods.png) | ![Drop to install](img/drop.png) |
 | ![Crash help](img/crash.png) | ![Finding the faulty mod](img/search.png) |
 | ![FPS with and without mods](img/fps.png) | ![Trophies](img/trophies.png) |
-| ![Loading shaders](img/loading.png) |  |
+| ![Loading shaders](img/loading.png) | ![Servers](img/servers.png) |
 
 ## How it works
 
@@ -55,6 +56,7 @@ With the menu open it does use some RAM and graphics card, because the backgroun
 
 - **Mods:** it looks for the `mods` folder of your game. To turn a mod off it adds `.apagado` to its name, and removes it to turn it on again.
 - **FPS:** it reads them from the log larp writes. It does not hook into the game.
+- **Servers:** it reads the public list from `americasm.tech` and opens AmericasM with the server you choose. If you don't have AmericasM, it opens its download page in your browser: the launcher downloads and installs nothing. AmericasM uses its own game settings, not the ones of your games here.
 - **Your data:** settings, sessions and trophies are text files in the launcher's own folder.
 
 ## What's new in 1.5.2
@@ -178,7 +180,7 @@ In **Settings > Colours**: day, sunset, night, neon and storm, or let them chang
 ## Good to know
 
 - The .exe is not signed, so Windows may warn you the first time.
-- It does not connect to the internet and saves everything in its own folder.
+- It saves everything in its own folder. It only connects to the internet if you open **Servers**, to read the list from `americasm.tech`. It sends nothing about you or your games, but that site sees your IP address, like any website.
 - Only install mods from sites you trust: the launcher copies them, it cannot tell whether they are safe.
 - To remove it, turn off "Open when the PC starts" in Settings if you used it, and delete the folder.
 
@@ -221,6 +223,7 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 - **Instalar mods:** suelta en la ventana un `.asi`, un `.zip` o una carpeta
 - **Buscar el mod que falla:** cuando el juego se cierra y no sabes por qué, lo encuentra en unas pocas partidas
 - **FPS con y sin mods:** mira cuánto te cuesta cada mod
+- **Servidores:** los servidores públicos de [AmericasM](https://americasm.tech), un programa aparte para jugar en línea. Eliges uno y se abre AmericasM y entra. La lista solo se pide al abrir esa página
 - **Liberar RAM:** cierra solo los programas que tú marques. Discord no se toca
 - **Barra de carga de efectos:** porcentaje y tiempo que falta, si tu versión de larp lo da
 - **Partidas:** tiempo jugado y FPS reales, leídos del registro que larp deja en la carpeta del juego
@@ -240,6 +243,7 @@ Con el menú abierto sí gasta algo de RAM y de gráfica, porque el fondo se dib
 
 - **Mods:** busca la carpeta `mods` de tu juego. Para apagar un mod le añade `.apagado` al nombre, y se lo quita para encenderlo.
 - **FPS:** los lee del registro que escribe larp. No se mete dentro del juego.
+- **Servidores:** lee la lista pública de `americasm.tech` y abre AmericasM con el servidor que elijas. Si no tienes AmericasM, abre su página de descarga en el navegador: el launcher no descarga ni instala nada. AmericasM usa sus propios ajustes del juego, no los de tus juegos de aquí.
 - **Tus datos:** los ajustes, las partidas y los trofeos son archivos de texto en la carpeta del launcher.
 
 ### Novedades de la 1.5.2
@@ -363,7 +367,7 @@ En **Ajustes > Colores**: día, atardecer, noche, neón y tormenta, o que cambie
 ### Conviene saber
 
 - El .exe no está firmado: Windows puede avisar la primera vez.
-- No se conecta a internet y lo guarda todo en su propia carpeta.
+- Lo guarda todo en su propia carpeta. Solo se conecta a internet si abres **Servidores**, para leer la lista de `americasm.tech`. No envía nada tuyo ni de tus juegos, pero esa web ve tu dirección IP, como cualquier página.
 - Instala solo mods de sitios de los que te fíes: el launcher los copia, no puede saber si son seguros.
 - Para quitarlo, desactiva "Abrir al encender el PC" en Ajustes si lo usaste y borra la carpeta.
 

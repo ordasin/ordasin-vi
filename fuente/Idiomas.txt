@@ -293,3 +293,20 @@ storm|tempestade|orage|Gewitter|tempesta
 Y O U R   G A M E S   O N   Y O U R   P C|O S   T E U S   J O G O S   N O   P C|T E S   J E U X   S U R   T O N   P C|D E I N E   S P I E L E   A M   P C|I   T U O I   G I O C H I   S U L   P C
 Effects|Efeitos|Effets|Effekte|Effetti
 Press any button to skip|Prime qualquer botão para saltar|Appuie sur un bouton pour passer|Beliebige Taste zum Überspringen|Premi un tasto per saltare
+Servers|Servidores|Serveurs|Server|Server
+Looking for servers…|Procurando servidores…|Recherche de serveurs…|Suche nach Servern…|Ricerca dei server…
+I couldn't read the server list. Try again.|Não consegui ler a lista de servidores. Tente outra vez.|Je n'ai pas pu lire la liste des serveurs. Réessaie.|Ich konnte die Serverliste nicht lesen. Versuch es noch einmal.|Non sono riuscito a leggere l'elenco dei server. Riprova.
+There are no servers open right now.|Neste momento não há nenhum servidor aberto.|Aucun serveur n'est ouvert pour le moment.|Im Moment ist kein Server offen.|Al momento non ci sono server aperti.
+Refresh the list|Atualizar a lista|Actualiser la liste|Liste aktualisieren|Aggiorna l'elenco
+Refresh|Atualizar|Actualiser|Aktualisieren|Aggiorna
+Join|Entrar|Rejoindre|Beitreten|Entra
+AmericasM website|Site do AmericasM|Site d'AmericasM|AmericasM-Website|Sito di AmericasM
+Download AmericasM|Baixar o AmericasM|Télécharger AmericasM|AmericasM herunterladen|Scarica AmericasM
+Full|Cheio|Complet|Voll|Pieno
+Whitelist|Whitelist|Liste blanche|Whitelist|Whitelist
+players|jogadores|joueurs|Spieler|giocatori
+AmericasM opens and joins the server. It uses its own game settings.|O AmericasM abre e entra no servidor. Usa suas próprias configurações do jogo.|AmericasM s'ouvre et rejoint le serveur. Il utilise ses propres réglages du jeu.|AmericasM öffnet sich und tritt dem Server bei. Es nutzt eigene Spieleinstellungen.|AmericasM si apre ed entra nel server. Usa le proprie impostazioni di gioco.
+To join you need AmericasM, a separate program. You download it from its website.|Para entrar é preciso o AmericasM, um programa à parte. Ele é baixado no site dele.|Pour rejoindre, il faut AmericasM, un programme à part. Il se télécharge sur son site.|Zum Beitreten brauchst du AmericasM, ein eigenes Programm von seiner Website.|Per entrare serve AmericasM, un programma a parte. Si scarica dal suo sito.
+Opening AmericasM…|Abrindo o AmericasM…|Ouverture d'AmericasM…|AmericasM wird geöffnet…|Apertura di AmericasM…
+Could not open AmericasM.|Não foi possível abrir o AmericasM.|Impossible d'ouvrir AmericasM.|AmericasM konnte nicht geöffnet werden.|Impossibile aprire AmericasM.
+Could not open the browser.|Não foi possível abrir o navegador.|Impossible d'ouvrir le navigateur.|Der Browser konnte nicht geöffnet werden.|Impossibile aprire il browser.
